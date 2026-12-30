@@ -1,0 +1,11 @@
+_site/
+__pycache__/
+.venv/
+.DS_Store
+*.zip
+*.epub
+*.docx
+*.pyc
+Preview-All-Books.html
+START-HERE.txt
+private/
